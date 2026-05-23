@@ -1,0 +1,3 @@
+P01;Juan / Pedro;Carlos / Luis;6-4;6-2
+P02;Ale Galán / Lebrón;Tapia / Coello;7-6;5-7;6-4
+P03;María / Ana;Sofía / Lucía;6-1;6-0
